@@ -6,5 +6,5 @@ cada push a `main`.
 
 ```sh
 brew install hugo
-hugo server   # http://localhost:1313/web/
+hugo server   # http://localhost:1313/
 ```

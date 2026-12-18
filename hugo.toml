@@ -1,5 +1,5 @@
 # Production overrides baseURL from the Pages workflow; this one serves `hugo server`.
-baseURL = "https://despachitolabs.github.io/web/"
+baseURL = "https://despachitolabs.com/"
 title = "DespachitoLabs"
 defaultContentLanguage = "en"
 defaultContentLanguageInSubdir = false
