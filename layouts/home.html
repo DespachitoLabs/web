@@ -1,12 +1,13 @@
 {{ define "main" }}
 <section class="hero">
-  <h1>{{ .Title }}</h1>
-  <p class="lead">{{ i18n "madeIn" }}</p>
-  {{ .Content }}
+  <div>
+    <h1>{{ i18n "headline" }} <span>{{ i18n "emphasis" }}</span></h1>
+    <a class="button" href="#apps">{{ i18n "explore" }} <span aria-hidden="true">↓</span></a>
+  </div>
 </section>
 {{ with site.GetPage "/apps" }}
-<section>
-  <h2>{{ i18n "apps" }}</h2>
+<section id="apps">
+  <h2>{{ i18n "collection" }}</h2>
   <div class="apps">{{ range .Sections.ByWeight }}{{ partial "app-card.html" . }}{{ end }}</div>
 </section>
 {{ end }}

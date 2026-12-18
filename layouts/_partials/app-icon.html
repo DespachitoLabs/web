@@ -1,0 +1,6 @@
+<picture>
+  {{ with .app.Params.iconDark }}
+    <source media="(prefers-color-scheme: dark)" srcset="{{ . | relURL }}">
+  {{ end }}
+  <img src="{{ .app.Params.icon | relURL }}" width="{{ .size }}" height="{{ .size }}" alt="{{ .alt }}">
+</picture>

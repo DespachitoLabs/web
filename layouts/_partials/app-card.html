@@ -1,6 +1,11 @@
 <a class="app-card" href="{{ .RelPermalink }}">
-  {{ with .Params.icon }}<img class="icon" src="{{ . | relURL }}" alt="" width="64" height="64">{{ end }}
-  <h3>{{ .Title }}</h3>
-  <p>{{ .Params.tagline }}</p>
-  {{ if not .Params.appStoreURL }}<span class="badge">{{ i18n "comingSoon" }}</span>{{ end }}
+  <div>
+    {{ if not .Params.appStoreURL }}<span class="badge">{{ i18n "comingSoon" }}</span>{{ end }}
+    <h3>{{ .Title }}</h3>
+    <p>{{ .Params.tagline }}</p>
+    <span class="discover">{{ i18n "discover" }} {{ .Title }} <span aria-hidden="true">↗</span></span>
+  </div>
+  {{ if .Params.icon }}
+  <div class="art">{{ partial "app-icon.html" (dict "app" . "size" 512 "alt" "") }}</div>
+  {{ end }}
 </a>

@@ -8,6 +8,7 @@
   <meta name="color-scheme" content="light dark">
   {{ range .AllTranslations }}<link rel="alternate" hreflang="{{ .Language.Locale }}" href="{{ .Permalink }}">
   {{ end }}<link rel="stylesheet" href="{{ "style.css" | relURL }}">
+  <script defer src="{{ "theme.js" | relURL }}"></script>
 </head>
 <body>
   {{ partial "header.html" . }}

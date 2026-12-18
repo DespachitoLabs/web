@@ -4,6 +4,7 @@ tagline: Deja ir tus pensamientos.
 description: Escribe lo que tienes en la cabeza, guarda unos pocos pensamientos un tiempo y déjalos ir cuando quieras.
 platforms: [iPhone, iPad, Mac]
 icon: apps/awhile/icon.png
+iconDark: apps/awhile/icon-dark.png
 screenshots: []
 appStoreURL: ""
 weight: 1
