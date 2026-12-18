@@ -9,8 +9,11 @@ publica en GitHub Pages con cada push a `main`. Las tareas van en el board de De
 - `content/<idioma>/`: un árbol por idioma (`en`, `es`) con las mismas rutas. Una página sin
   traducción solo aparece en su idioma.
 - `content/<idioma>/apps/<app>/`: una sección por app. `_index.md` es la ficha (front matter
-  `tagline`, `platforms`, `appStoreURL`, `weight`); `privacy.md` y `support.md` son las páginas que
+  `tagline`, `platforms`, `icon`, `screenshots`, `appStoreURL`, `weight`); `privacy.md` y `support.md` son las páginas que
   pide la App Store. `appStoreURL` vacío muestra «Próximamente».
+- Las imágenes de cada app van en `static/apps/<app>/`, compartidas por todos los idiomas.
+  `icon` es la ruta del icono (el `AppIcon.icns` de la app compilada para el Mac, pasado a PNG de
+  512 px) y `screenshots` una lista de `{src, alt}`, con el `alt` traducido en cada idioma.
 - Una app que aún no ha salido lleva `draft: true` en sus tres archivos y en todos los idiomas:
   no se publica. Para verla en local: `hugo server -D`.
 - `layouts/`: plantillas (estructura de Hugo 0.146 o posterior). `section.html` pinta la ficha de

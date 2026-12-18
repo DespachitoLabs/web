@@ -3,6 +3,8 @@ title: Awhile
 tagline: Let thoughts go.
 description: Write down what's on your mind, keep a few thoughts for a while, and let them go when you're ready.
 platforms: [iPhone, iPad, Mac]
+icon: apps/awhile/icon.png
+screenshots: []
 appStoreURL: ""
 weight: 1
 ---

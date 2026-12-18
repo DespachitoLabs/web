@@ -1,11 +1,15 @@
 {{ define "main" }}
 {{ if .Params.tagline }}
 <article class="app">
+  {{ with .Params.icon }}<img class="icon icon-large" src="{{ . | relURL }}" alt="{{ i18n "appIcon" }}" width="128" height="128">{{ end }}
   <h1>{{ .Title }}</h1>
   <p class="lead">{{ .Params.tagline }}</p>
   <p class="platforms">{{ i18n "availableOn" }} {{ delimit .Params.platforms ", " }}</p>
   {{ with .Params.appStoreURL }}<p><a class="button" href="{{ . }}">{{ i18n "downloadOnAppStore" }}</a></p>
   {{ else }}<p><span class="badge">{{ i18n "comingSoon" }}</span></p>{{ end }}
+  {{ with .Params.screenshots }}
+  <div class="screenshots">{{ range . }}<img src="{{ .src | relURL }}" alt="{{ .alt }}" loading="lazy">{{ end }}</div>
+  {{ end }}
   {{ .Content }}
   <nav class="app-links">{{ range .RegularPages.ByWeight }}<a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ end }}</nav>
 </article>

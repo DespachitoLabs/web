@@ -1,4 +1,5 @@
 <a class="app-card" href="{{ .RelPermalink }}">
+  {{ with .Params.icon }}<img class="icon" src="{{ . | relURL }}" alt="" width="64" height="64">{{ end }}
   <h3>{{ .Title }}</h3>
   <p>{{ .Params.tagline }}</p>
   {{ if not .Params.appStoreURL }}<span class="badge">{{ i18n "comingSoon" }}</span>{{ end }}
