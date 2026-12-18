@@ -1,0 +1,23 @@
+<script>
+  {{ if and .IsHome (eq site.Language.Lang "en") }}
+  // Keep internal navigation in the language of the page the visitor came from.
+  const home = new URL({{ .RelPermalink }}, location.href)
+  if (location.pathname === home.pathname && !document.referrer.startsWith(home.href)) {
+    let language
+    try {
+      language = localStorage.getItem('language')
+    } catch {}
+    if ((language || navigator.language).split('-')[0].toLowerCase() === 'es') {
+      const spanish = document.querySelector('link[hreflang="es-ES"]')
+      if (spanish) location.replace(spanish.href + location.search + location.hash)
+    }
+  }
+  {{ end }}
+  document.addEventListener('click', event => {
+    const link = event.target.closest('a.language')
+    if (!link) return
+    try {
+      localStorage.setItem('language', link.hreflang.split('-')[0])
+    } catch {}
+  })
+</script>
