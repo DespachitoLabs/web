@@ -1,0 +1,24 @@
+# Production overrides baseURL from the Pages workflow; this one serves `hugo server`.
+baseURL = "https://despachitolabs.github.io/web/"
+title = "DespachitoLabs"
+defaultContentLanguage = "en"
+defaultContentLanguageInSubdir = false
+disableKinds = ["taxonomy", "term", "rss"]
+enableRobotsTXT = true
+
+[params]
+  # Not live until the company domain and email exist (DespachitoLabs#1, #2).
+  email = "hello@despachitolabs.com"
+
+# Adding a language: a block here, i18n/<code>.toml and content/<code>/.
+[languages]
+  [languages.en]
+    label = "English"
+    locale = "en-US"
+    contentDir = "content/en"
+    weight = 1
+  [languages.es]
+    label = "Español"
+    locale = "es-ES"
+    contentDir = "content/es"
+    weight = 2

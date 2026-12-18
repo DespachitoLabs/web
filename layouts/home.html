@@ -1,0 +1,13 @@
+{{ define "main" }}
+<section class="hero">
+  <h1>{{ .Title }}</h1>
+  <p class="lead">{{ i18n "madeIn" }}</p>
+  {{ .Content }}
+</section>
+{{ with site.GetPage "/apps" }}
+<section>
+  <h2>{{ i18n "apps" }}</h2>
+  <div class="apps">{{ range .Sections.ByWeight }}{{ partial "app-card.html" . }}{{ end }}</div>
+</section>
+{{ end }}
+{{ end }}

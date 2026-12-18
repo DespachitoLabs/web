@@ -1,0 +1,16 @@
+{{ define "main" }}
+{{ if .Params.tagline }}
+<article class="app">
+  <h1>{{ .Title }}</h1>
+  <p class="lead">{{ .Params.tagline }}</p>
+  <p class="platforms">{{ i18n "availableOn" }} {{ delimit .Params.platforms ", " }}</p>
+  {{ with .Params.appStoreURL }}<p><a class="button" href="{{ . }}">{{ i18n "downloadOnAppStore" }}</a></p>
+  {{ else }}<p><span class="badge">{{ i18n "comingSoon" }}</span></p>{{ end }}
+  {{ .Content }}
+  <nav class="app-links">{{ range .RegularPages.ByWeight }}<a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ end }}</nav>
+</article>
+{{ else }}
+<h1>{{ .Title }}</h1>
+<div class="apps">{{ range .Sections.ByWeight }}{{ partial "app-card.html" . }}{{ end }}</div>
+{{ end }}
+{{ end }}
