@@ -16,7 +16,10 @@ a:focus-visible { outline: 3px solid #9687ff; outline-offset: 5px; }
 .site-header, .site-footer { justify-content: space-between; padding-block: 1.65rem; }
 .site-header { border-bottom: 1px solid var(--line); }
 .site-header a, .app-card, .button { text-decoration: none; }
-#theme { font: inherit; background: transparent; color: inherit; border: 1px solid var(--line); padding: .48rem .6rem; border-radius: 2rem; cursor: pointer; }
+.theme { position: relative; display: inline-flex; align-items: center; }
+.theme:has(> [hidden]) { display: none; }
+.theme svg { position: absolute; right: .75rem; pointer-events: none; }
+#theme { appearance: none; font: inherit; background: transparent; color: inherit; border: 1px solid var(--line); padding: .48rem 2rem .48rem .9rem; border-radius: 2rem; cursor: pointer; }
 .brand { font-size: 1.35rem; font-weight: 680; letter-spacing: -.05em; gap: .45rem; }
 .site-header nav { gap: 2rem; font-size: .94rem; font-weight: 500; color: light-dark(#303145, #dbdce8); }
 .site-header nav a:hover, .app-card:hover .discover { color: light-dark(#4e43ce, #aba3ff); }
@@ -80,7 +83,8 @@ li { margin-block: .8rem; }
 }
 @media (max-width: 570px) {
   .site-header nav a[href^="mailto"], .language svg { display: none; }
-  #theme { padding: .4rem .2rem; }
+  #theme { padding: .4rem 1.65rem .4rem .65rem; }
+  .theme svg { right: .55rem; }
   .site-header nav { gap: .6rem; }
   .language { padding-left: .6rem; }
   .app-card p { max-width: 9em; }
