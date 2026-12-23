@@ -1,10 +1,10 @@
 ---
-title: Awhile privacy policy
+title: Skeplet privacy policy
 linkTitle: Privacy
 weight: 1
 lastmod: 2026-12-18
 ---
-**Awhile collects no data.** DespachitoLabs has no servers, no accounts, no analytics, no advertising and no tracking. We can't see what you write.
+**Skeplet collects no data.** DespachitoLabs has no servers, no accounts, no analytics, no advertising and no tracking. We can't see what you write.
 
 ## Where your thoughts live
 
@@ -16,7 +16,7 @@ If you choose to scan text with the camera, the image is processed on your devic
 
 ## Apple Health
 
-If you allow it, Awhile can save how you feel to Apple Health as a momentary emotion. It never includes the text of your thoughts. You can turn this off at any time in the Health app.
+If you allow it, Skeplet can save how you feel to Apple Health as a momentary emotion. It never includes the text of your thoughts. You can turn this off at any time in the Health app.
 
 ## Contact
 

@@ -1,10 +1,10 @@
 ---
-title: Política de privacidad de Awhile
+title: Política de privacidad de Skeplet
 linkTitle: Privacidad
 weight: 1
 lastmod: 2026-12-18
 ---
-**Awhile no recoge ningún dato.** DespachitoLabs no tiene servidores, cuentas, analíticas, publicidad ni rastreo. No podemos ver lo que escribes.
+**Skeplet no recoge ningún dato.** DespachitoLabs no tiene servidores, cuentas, analíticas, publicidad ni rastreo. No podemos ver lo que escribes.
 
 ## Dónde se guardan tus pensamientos
 
@@ -16,7 +16,7 @@ Si eliges escanear texto con la cámara, la imagen se procesa en tu dispositivo 
 
 ## Salud de Apple
 
-Si lo permites, Awhile puede guardar cómo te sientes en la app Salud como una emoción del momento. Nunca incluye el texto de tus pensamientos. Puedes desactivarlo cuando quieras en la app Salud.
+Si lo permites, Skeplet puede guardar cómo te sientes en la app Salud como una emoción del momento. Nunca incluye el texto de tus pensamientos. Puedes desactivarlo cuando quieras en la app Salud.
 
 ## Contacto
 

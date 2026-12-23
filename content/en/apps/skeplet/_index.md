@@ -1,13 +1,14 @@
 ---
-title: Awhile
+title: Skeplet
 tagline: Let thoughts go.
 description: Write down what's on your mind, keep a few thoughts for a while, and let them go when you're ready.
 platforms: [iPhone, iPad, Mac]
-icon: apps/awhile/icon.png
-iconDark: apps/awhile/icon-dark.png
+icon: apps/skeplet/icon.png
+iconDark: apps/skeplet/icon-dark.png
 screenshots: []
 appStoreURL: ""
 weight: 1
+aliases: [/apps/awhile/]
 ---
 Write down what's on your mind. Keep a few thoughts with you, from one to six, each in its own bubble, and let them go whenever you're ready.
 

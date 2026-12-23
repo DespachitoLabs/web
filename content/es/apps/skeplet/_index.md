@@ -1,13 +1,14 @@
 ---
-title: Awhile
+title: Skeplet
 tagline: Deja ir tus pensamientos.
 description: Escribe lo que tienes en la cabeza, guarda unos pocos pensamientos un tiempo y déjalos ir cuando quieras.
 platforms: [iPhone, iPad, Mac]
-icon: apps/awhile/icon.png
-iconDark: apps/awhile/icon-dark.png
+icon: apps/skeplet/icon.png
+iconDark: apps/skeplet/icon-dark.png
 screenshots: []
 appStoreURL: ""
 weight: 1
+aliases: [/apps/awhile/]
 ---
 Escribe lo que tienes en la cabeza. Guarda unos pocos pensamientos, de uno a seis, cada uno en su burbuja, y déjalos ir cuando quieras.
 

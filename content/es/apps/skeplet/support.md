@@ -1,5 +1,5 @@
 ---
-title: Soporte de Awhile
+title: Soporte de Skeplet
 linkTitle: Soporte
 weight: 2
 ---
@@ -8,7 +8,7 @@ weight: 2
 ## Preguntas frecuentes
 
 **Mis burbujas no aparecen en mi otro dispositivo.**
-Comprueba que los dos dispositivos usan la misma cuenta de Apple y que iCloud está activado para Awhile en Ajustes.
+Comprueba que los dos dispositivos usan la misma cuenta de Apple y que iCloud está activado para Skeplet en Ajustes.
 
 **¿Cómo recupero un pensamiento que dejé ir?**
 No se puede: dejarlo ir es definitivo, a propósito.
