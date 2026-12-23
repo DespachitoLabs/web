@@ -8,7 +8,6 @@ iconDark: apps/skeplet/icon-dark.png
 screenshots: []
 appStoreURL: ""
 weight: 1
-aliases: [/apps/awhile/]
 ---
 Write down what's on your mind. Keep a few thoughts with you, from one to six, each in its own bubble, and let them go whenever you're ready.
 

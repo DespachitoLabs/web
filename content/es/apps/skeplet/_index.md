@@ -8,7 +8,6 @@ iconDark: apps/skeplet/icon-dark.png
 screenshots: []
 appStoreURL: ""
 weight: 1
-aliases: [/apps/awhile/]
 ---
 Escribe lo que tienes en la cabeza. Guarda unos pocos pensamientos, de uno a seis, cada uno en su burbuja, y déjalos ir cuando quieras.
 
